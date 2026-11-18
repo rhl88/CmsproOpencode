@@ -1,0 +1,27 @@
+/* OpenCode 转发代理 - 自定义样式 */
+.opencode-status-card .card-body {
+    padding: 1.5rem;
+}
+.opencode-log {
+    background: #1a1a2e;
+    color: #e0e0e0;
+    font-family: 'Cascadia Code', 'Fira Code', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    padding: 1rem;
+    border-radius: 4px;
+    height: 240px;
+    overflow-y: auto;
+}
+.opencode-log .log-time {
+    color: #6c757d;
+}
+.opencode-log .log-info {
+    color: #adb5bd;
+}
+.opencode-log .log-success {
+    color: #51cf66;
+}
+.opencode-log .log-error {
+    color: #ff6b6b;
+}

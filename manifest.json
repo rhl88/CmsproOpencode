@@ -1,0 +1,80 @@
+{
+    "id": "cmspro.opencode",
+    "name": "OpenCode 转发代理",
+    "description": "将 OpenCode 模型包装为标准 OpenAI 兼容 API，支持多账号故障转移、统一走 Zen 通道（对话与模型列表，复刻 CLI 请求特征）、模型列表缓存、流式与非流式响应、代理 IP 池调度与可用性自动检测，供 Trae、Cursor、Cline 客户端等第三方应用直接对接。",
+    "version": "1.4.2",
+    "icon": "fa fa-random",
+    "author": "CmsPro",
+    "require": {
+        "php": ">=8.3",
+        "cmspro": ">=5.0.0"
+    },
+    "providers": [
+        "ServiceProvider"
+    ],
+    "hooks": "Hooks",
+    "install": "Install",
+    "menus": [
+        {
+            "title": "OpenCode 转发",
+            "icon": "fa fa-random",
+            "code": "admin_cmspro_opencodes",
+            "order": 92,
+            "children": [
+                {
+                    "title": "控制面板",
+                    "icon": "fa fa-dashboard",
+                    "path": "/admin/cmspro/opencode",
+                    "code": "admin_cmspro_opencode",
+                    "order": 1
+                },
+                {
+                    "title": "账号管理",
+                    "icon": "fa fa-user-circle",
+                    "path": "/admin/cmspro/opencode/accounts",
+                    "code": "admin_cmspro_opencode_accounts",
+                    "order": 2
+                },
+                {
+                    "title": "代理IP池",
+                    "icon": "fa fa-server",
+                    "path": "/admin/cmspro/opencode/proxy-ips",
+                    "code": "admin_cmspro_opencode_proxy_ips",
+                    "order": 3
+                },
+                {
+                    "title": "模型管理",
+                    "icon": "fa fa-cubes",
+                    "path": "/admin/cmspro/opencode/models",
+                    "code": "admin_cmspro_opencode_models",
+                    "order": 4
+                },
+                {
+                    "title": "调用日志",
+                    "icon": "fa fa-list-alt",
+                    "path": "/admin/cmspro/opencode/logs",
+                    "code": "admin_cmspro_opencode_logs",
+                    "order": 5
+                },
+                {
+                    "title": "配置管理",
+                    "icon": "fa fa-cog",
+                    "path": "/admin/cmspro/opencode/setting",
+                    "code": "admin_cmspro_opencode_setting",
+                    "order": 6
+                }
+            ]
+        }
+    ],
+    "permissions": [
+        {
+            "code": "cmspro.opencode.manage",
+            "name": "OpenCode 转发管理"
+        },
+        {
+            "code": "cmspro.opencode.setting",
+            "name": "OpenCode 转发配置"
+        }
+    ],
+    "runtime_files": []
+}
